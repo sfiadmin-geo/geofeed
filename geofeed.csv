@@ -1,0 +1,35 @@
+# Seamless Fiber Innovations L.L.C.
+# ARIN Org ID: SFIL-6
+# AS399917 / AS53610
+# https://www.seamlessfiberinnovations.com
+# Contact: support@seamlessfiberinnovations.com
+#
+# Format: ip_prefix,country_code,region_code,city,postal_code
+# Per RFC 8805 - A Format for Self-Published IP Geolocation Feeds
+#
+# === 23.152.72.0/24 ===
+23.152.72.0/24,US,US-IL,Neoga,62447
+#
+# === 69.5.60.0/22 ===
+69.5.60.0/24,US,US-IL,Marshall,62441
+69.5.61.0/24,US,US-IL,Marshall,62441
+69.5.62.0/24,US,US-IL,Neoga,62447
+69.5.63.0/24,US,US-IL,Neoga,62447
+#
+# === 74.214.164.0/22 ===
+74.214.164.0/24,US,US-IL,Marshall,62441
+74.214.165.0/24,US,US-IL,Marshall,62441
+74.214.166.0/24,US,US-IL,Marshall,62441
+74.214.167.0/24,US,US-IL,Marshall,62441
+#
+# === 104.152.212.0/22 ===
+104.152.212.0/24,US,US-IL,Marshall,62441
+104.152.213.0/24,US,US-IL,Marshall,62441
+104.152.214.0/24,US,US-IL,Casey,62420
+104.152.215.0/24,US,US-IL,Casey,62420
+#
+# === 2607:4340::/32 (IPv6) ===
+# East side - Marshall, Casey, Martinsville
+2607:4340::/33,US,US-IL,Marshall,62441
+# West side - Mattoon, Neoga, Strasburg
+2607:4340:8000::/33,US,US-IL,Neoga,62447
